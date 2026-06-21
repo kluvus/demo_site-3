@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Контакты | Демо-сайт</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f8faff;
+            color: #1e2a41;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .header {
+            background: white;
+            padding: 18px 0;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+        }
+
+        .header-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+        }
+        .logo span {
+            color: #4a7cf7;
+        }
+
+        .nav a {
+            color: #1e2a41;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: 500;
+            transition: 0.2s;
+        }
+        .nav a:hover {
+            color: #4a7cf7;
+        }
+        .nav a.active {
+            color: #4a7cf7;
+            border-bottom: 3px solid #4a7cf7;
+            padding-bottom: 4px;
+        }
+
+        .page-title {
+            padding: 50px 0 20px;
+        }
+        .page-title h1 {
+            font-size: 36px;
+        }
+
+        .contacts-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            padding: 30px 0 60px;
+        }
+
+        .contact-item {
+            background: white;
+            padding: 25px;
+            border-radius: 16px;
+            border: 1px solid #eef2f9;
+            margin-bottom: 16px;
+        }
+        .contact-item .label {
+            font-weight: 600;
+            color: #4a5a72;
+        }
+        .contact-item .value {
+            font-size: 18px;
+            margin-top: 4px;
+        }
+
+        .contact-form {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            border: 1px solid #eef2f9;
+        }
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 14px 16px;
+            border: 1px solid #dce2ec;
+            border-radius: 12px;
+            font-size: 15px;
+            margin-bottom: 14px;
+            font-family: inherit;
+        }
+        .contact-form textarea {
+            height: 100px;
+            resize: vertical;
+        }
+        .contact-form button {
+            width: 100%;
+            padding: 14px;
+            background: #4a7cf7;
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .contact-form button:hover {
+            background: #365fcc;
+        }
+
+        .footer {
+            background: #111827;
+            color: #9aa3b5;
+            text-align: center;
+            padding: 25px 20px;
+            margin-top: 40px;
+        }
+
+        max-width: 768px {
+            .contacts-info {
+                grid-template-columns: 1fr;
+            }
+            .nav a {
+                margin-left: 12px;
+                font-size: 14px;
+            }
+            .page-title h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-inner">
+            <div class="logo">Лого<span>тип</span></div>
+            <nav class="nav">
+                <a href="index.html">Главная</a>
+                <a href="services.html">Услуги</a>
+                <a href="contacts.html" class="active">Контакты</a>
+
+</nav>
+        </div>
+    </header>
+
+    <section class="page-title">
+        <div class="container">
+            <h1>Контакты</h1>
+            <p style="color: #4a5a72;">Свяжитесь с нами любым удобным способом</p>
+        </div>
+    </section>
+
+    <section class="contacts-info">
+        <div class="container" style="display: grid; grid-template-columns: 1fr 1fr; gap: 50px; padding: 0 20px 60px;">
+            <div>
+                <div class="contact-item">
+                    <div class="label">📞 Телефон</div>
+                    <div class="value">+7 (999) 123-45-67</div>
+                </div>
+                <div class="contact-item">
+                    <div class="label">✉️ E-mail</div>
+                    <div class="value">info@demo-site.ru</div>
+                </div>
+                <div class="contact-item">
+                    <div class="label">📍 Адрес</div>
+                    <div class="value">г. Москва, ул. Примерная, д. 1</div>
+                </div>
+                <div class="contact-item">
+                    <div class="label">⏰ Режим работы</div>
+                    <div class="value">Ежедневно с 10:00 до 20:00</div>
+                </div>
+            </div>
+
+            <div>
+                <div class="contact-form">
+                    <h3 style="margin-bottom: 20px;">Напишите нам</h3>
+                    <form onsubmit="alert('Демо-форма. В реальном проекте заявка придёт вам на почту.'); return false;">
+                        <input type="text" placeholder="Имя" required />
+                        <input type="tel" placeholder="Телефон" required />
+                        <input type="email" placeholder="E-mail" />
+                        <textarea placeholder="Сообщение"></textarea>
+                        <button type="submit">Отправить</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2026 Трёхстраничный сайт. Демо-версия.</p>
+    </footer>
+
+</body>
+</html>
+
+
+

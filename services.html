@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Услуги | Демо-сайт</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f8faff;
+            color: #1e2a41;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .header {
+            background: white;
+            padding: 18px 0;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+        }
+
+        .header-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 800;
+        }
+        .logo span {
+            color: #4a7cf7;
+        }
+
+        .nav a {
+            color: #1e2a41;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: 500;
+            transition: 0.2s;
+        }
+        .nav a:hover {
+            color: #4a7cf7;
+        }
+        .nav a.active {
+            color: #4a7cf7;
+            border-bottom: 3px solid #4a7cf7;
+            padding-bottom: 4px;
+        }
+
+        .page-title {
+            padding: 50px 0 20px;
+        }
+        .page-title h1 {
+            font-size: 36px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            padding: 30px 0 60px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 30px 25px;
+            border-radius: 20px;
+            border: 1px solid #eef2f9;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+            text-align: center;
+        }
+        .service-card .icon {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+        .service-card h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        .service-card p {
+            font-size: 14px;
+            color: #5a6e88;
+        }
+
+        .footer {
+            background: #111827;
+            color: #9aa3b5;
+            text-align: center;
+            padding: 25px 20px;
+            margin-top: 40px;
+        }
+
+        max-width: 768px {
+            .nav a {
+                margin-left: 12px;
+                font-size: 14px;
+            }
+            .page-title h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-inner">
+            <div class="logo">Лого<span>тип</span></div>
+            <nav class="nav">
+                <a href="index.html">Главная</a>
+                <a href="services.html" class="active">Услуги</a>
+                <a href="contacts.html">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-title">
+        <div class="container">
+            <h1>Наши услуги</h1>
+            <p style="color: #4a5a72;">Посмотрите, что мы предлагаем</p>
+        </div>
+    </section>
+
+    <section class="services-grid">
+        <div class="container" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; padding: 0 20px 60px;">
+            <div class="service-card">
+                <div class="icon">🖥️</div>
+                <h3>Сайт-визитка</h3>
+                <p>От 8 000 ₽. 3 страницы под ключ.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon">📱</div>
+                <h3>Адаптивный дизайн</h3>
+                <p>Красиво на телефоне и планшете.</p>
+            </div>
+            <div class="service-card">
+
+<div class="icon">🛒</div>
+                <h3>Сайт-витрина</h3>
+                <p>От 12 000 ₽. Каталог товаров.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon">⚡</div>
+                <h3>Быстрый запуск</h3>
+                <p>Готово за 1–2 дня.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2026 Трёхстраничный сайт. Демо-версия.</p>
+    </footer>
+
+</body>
+</html>
